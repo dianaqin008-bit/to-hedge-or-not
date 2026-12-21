@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.ipynb_checkpoints/
+# Raw downloads are cached here and can always be fetched again.
+data/raw/
+# Yahoo Finance prices: built on the first run, not passed on
+data/processed/prices.csv
