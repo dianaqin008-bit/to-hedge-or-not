@@ -131,8 +131,8 @@ fig.savefig(FIGURES / "growth_of_10k.png")
 plt.show()
 
 # %% [markdown]
-# \$10,000 put into each Vanguard fund on 2012-11-08 was worth about \$92,300
-# unhedged and \$56,600 hedged on 2026-12-18. Most of the difference built up in
+# 10,000 dollars put into each Vanguard fund on 2012-11-08 was worth about
+# 92,300 dollars unhedged and 56,600 dollars hedged on 2026-12-18. Most of the difference built up in
 # 2013 to 2015 and again from 2022. Between the end of 2015 and the end of 2021
 # the two funds grew by similar amounts (see the yearly table below).
 
@@ -267,7 +267,7 @@ print(f"USD/CAD from {crash.index[0]:%Y-%m-%d} to {crash.index[-1]:%Y-%m-%d}: "
 # %% [markdown]
 # ## What I conclude
 #
-# - Over this period the unhedged fund won clearly. \$10,000 put into VFV on 8 November 2012 became about \$92,300 by 18 December 2026, against about \$56,600 in the hedged VSP (17.1% a year against 13.1%). Most of that difference is one currency move: the US dollar rose 44% against the Canadian dollar, from 0.9986 to 1.4426.
+# - Over this period the unhedged fund won clearly. 10,000 dollars put into VFV on 8 November 2012 became about 92,300 dollars by 18 December 2026, against about 56,600 dollars in the hedged VSP (17.1% a year against 13.1%). Most of that difference is one currency move: the US dollar rose 44% against the Canadian dollar, from 0.9986 to 1.4426.
 #
 # - The exchange rate decides the winner each year. The hedged Vanguard fund had the higher return in 6 of the 13 complete years, and USD/CAD fell in every one of those six. The yearly change in USD/CAD explains 97% to 98.5% of the yearly gap between the two versions, depending on the fund family.
 #
